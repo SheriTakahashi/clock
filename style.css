@@ -1,0 +1,31 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #15151e;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.clock {
+  color: #fff0f5;
+  text-shadow: 0 0 20px #ee82ee;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.date {
+  font-size: 25px;
+}
+
+.time {
+  font-size: 100px;
+}
